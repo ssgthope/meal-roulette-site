@@ -4,35 +4,58 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Meal Roulette — Support</title>
-<style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 680px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; background: #FFFBEB; }
-  h1 { font-size: 1.8em; margin-bottom: 0.2em; }
-  h2 { font-size: 1.15em; margin-top: 1.8em; }
-  .tagline { color: #555; margin-top: 0; }
-  a { color: #c2185b; }
-</style>
+<meta name="description" content="Help and support for My Meal Roulette, the app that spins a wheel to choose your meal.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>My Meal Roulette</h1>
-<p class="tagline">Spin The Wheel To Choose Your Meal! 🍕</p>
+<main class="wrap">
+  <header class="hero">
+    <img class="app-icon" src="icon.png" alt="My Meal Roulette app icon">
+    <h1>My Meal Roulette</h1>
+    <p class="tagline">Spin The Wheel To Choose Your Meal! 🍕</p>
+    <nav class="tabs" aria-label="Pages">
+      <a class="tab yellow" href="./" aria-current="page">💬 Support</a>
+      <a class="tab cyan" href="privacy.html">🔒 Privacy</a>
+    </nav>
+  </header>
 
-<h2>Need help?</h2>
-<p>Email us at <a href="mailto:mymealroulette@gmail.com">mymealroulette@gmail.com</a> and we'll get back to you as soon as we can.</p>
+  <section class="card yellow center">
+    <h2>Need a hand?</h2>
+    <p>Questions, ideas or something not working? Send us a note and we'll get back to you as soon as we can.</p>
+    <a class="button" href="mailto:mymealroulette@gmail.com">Email Us</a>
+    <span class="email">mymealroulette@gmail.com</span>
+  </section>
 
-<h2>Common questions</h2>
-<p><strong>How do I change the cuisines on the wheel?</strong><br>
-Tap <em>Manage</em>, add or remove cuisines, then tap <em>Save Changes</em>. The wheel needs at least two cuisines.</p>
+  <h2 class="section-title">Common questions</h2>
+  <div class="faq">
+    <details>
+      <summary><span class="dot pink"></span>How do I change the cuisines on the wheel?</summary>
+      <p class="answer">Tap <strong>Manage</strong>, add or remove cuisines, then tap <strong>Save Changes</strong>. The wheel needs at least two cuisines.</p>
+    </details>
+    <details>
+      <summary><span class="dot yellow"></span>Where is my spin history?</summary>
+      <p class="answer">Tap <strong>History</strong> to see your last 20 spins. You can clear it from the same screen.</p>
+    </details>
+    <details>
+      <summary><span class="dot cyan"></span>How do I find a restaurant for my pick?</summary>
+      <p class="answer">After a spin, tap <strong>Find restaurants nearby</strong>. Google Maps opens with a search for that cuisine near you.</p>
+    </details>
+    <details>
+      <summary><span class="dot green"></span>Why did my cuisines and history disappear?</summary>
+      <p class="answer">Everything is stored only on your device. Deleting the app, or moving to a new phone, starts you fresh.</p>
+    </details>
+    <details>
+      <summary><span class="dot purple"></span>How do I turn the sounds off?</summary>
+      <p class="answer">Use the <strong>Sound Effects</strong> switch on the main screen.</p>
+    </details>
+  </div>
 
-<p><strong>Where is my spin history?</strong><br>
-Tap <em>History</em> to see your last 20 spins. You can clear it from the same screen.</p>
-
-<p><strong>Why did my cuisines and history disappear?</strong><br>
-Everything is stored only on your device. Deleting the app, or moving to a new phone, starts you fresh.</p>
-
-<p><strong>How do I turn the sounds off?</strong><br>
-Use the <em>Sound Effects</em> switch on the main screen.</p>
-
-<h2>Privacy</h2>
-<p>The app collects no personal data. Read the full <a href="privacy.html">privacy policy</a>.</p>
+  <footer>
+    <p>The app collects no personal data. Read the <a href="privacy.html">privacy policy</a>.</p>
+    <p>© 2026 Stephen Hope</p>
+  </footer>
+</main>
 </body>
 </html>
